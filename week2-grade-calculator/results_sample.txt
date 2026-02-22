@@ -1,0 +1,9 @@
+STUDENT GRADE CALCULATOR
+
+Arun    88.3   B   Very Good!
+Priya   81.3   B   Very Good!
+abi     92.3   A   Excellent!
+
+Class Average: 87.3
+Highest: abi
+Lowest: Priya
